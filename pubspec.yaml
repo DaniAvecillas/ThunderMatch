@@ -1,0 +1,29 @@
+name: thunder_match
+description: ThunderMatch - Thunder Bay Sports Edition (CS5450 Exercise 2)
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_animate: ^4.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/soccer_ball.png
+    - assets/images/basketball.png
+    - assets/images/american_football.png
+    - assets/images/tennis.png
+    - assets/images/baseball.png
+    - assets/images/olympic_rings.png
+    - assets/images/trophy.png
+    - assets/images/stadium.png
